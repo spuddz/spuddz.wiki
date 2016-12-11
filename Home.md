@@ -45,9 +45,9 @@
           begin
                Macro.Restart("no")
           end
- end
+     end
 
-function("Heal")
+    function("Heal")
      // RGB of a part of digimon hp , preferable about 25% of your digimon HP , this uses Hp DISK in slot F7
      if  Color.At coordinate is not (RGB)("132", "29", "18", "131", "124")
           begin
@@ -72,16 +72,16 @@ function("Heal")
                Keyboard.Hold keys("8")
                Keyboard.Release keys("8")
           end
-function
+    function
 
-function("Loot")
+    function("Loot")
      begin
           Keyboard.Hold keys("4")
           Keyboard.Release keys("4")
      end
-function
+    function
 
-function("TAB")
+    function("TAB")
      // If target doesnt have HP, tab to next one.
      if  Color.At coordinate is not (RGB)("133", "26", "19", "401", "55")
           and
@@ -91,13 +91,13 @@ function("TAB")
                Keyboard.Release keys("{<tab>}")
                Function.Execute("Heal")
           end
-function
+    function
 
-function("AntiAuto")
+    function("AntiAuto")
      begin
-          if  Color.Pixel pattern can be located on screen("13,77,186,0,110,9,61,169,0,180,18,95,192,200,-290,2,59,169,0,110,10,63,171,0,180,11,72,177", "0")
+          if  Color.Pixel pattern can be located on      screen("13,77,186,0,110,9,61,169,0,180,18,95,192,200,-290,2,59,169,0,110,10,63,171,0,180,11,72,177", "0")
                begin
-                    Color.Wait for and locate pixel pattern("13,77,186,0,110,9,61,169,0,180,18,95,192,200,-290,2,59,169,0,110,10,63,171,0,180,11,72,177", "10", "x", "y")
+                    Color.Wait for and locate pixel    pattern("13,77,186,0,110,9,61,169,0,180,18,95,192,200,-290,2,59,169,0,110,10,63,171,0,180,11,72,177", "10", "x", "y")
                     Variable.Evaluate (Math)("{y}+45", "y1")
                     Variable.Evaluate (Math)("{y}+55", "y2")
                     Variable.Evaluate (Math)("{y}+65", "y3")
