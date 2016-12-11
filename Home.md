@@ -1,4 +1,4 @@
- begin
+     begin
      Function.Execute("AntiAuto")
      Keyboard.Hold keys("{<tab>}")
      Keyboard.Release keys("{<tab>}")
